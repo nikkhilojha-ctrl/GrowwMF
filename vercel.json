@@ -5,7 +5,7 @@
   "installCommand": "",
   "outputDirectory": "static",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://RAILWAY_DOMAIN/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://growwmf-production.up.railway.app/api/:path*" }
   ],
   "headers": [
     {
